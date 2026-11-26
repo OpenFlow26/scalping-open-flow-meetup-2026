@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b11">
+  <meta name="description" content="Il primo meetup della community Scalping Open Flow: apericena insieme sabato 12 dicembre 2026, a Milano o nell’immediato hinterland. Lascia la tua pre-adesione.">
+  <title>Primo meetup Scalping Open Flow — 12 dicembre</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b11;
+      --panel: #111722;
+      --text: #f4f7fb;
+      --muted: #c1cad6;
+      --blue: #168cff;
+      --green: #70e600;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-width: 320px;
+      background: radial-gradient(ellipse at 50% 0%, #0c1c30 0, var(--bg) 48rem);
+      color: var(--text);
+      font: 400 1.05rem/1.6 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .wrap { width: min(100% - 2rem, 70rem); margin-inline: auto; }
+    header { padding: 1.15rem 0; }
+    .brand { display: inline-flex; gap: .65rem; align-items: center; color: var(--text); text-decoration: none; font-weight: 800; letter-spacing: .075em; font-size: .9rem; }
+    .brand-mark { width: .7rem; height: .7rem; border-radius: 50%; background: var(--green); box-shadow: 0 0 1rem #70e699; }
+    .hero-art { overflow: hidden; border: 1px solid #21334a; border-radius: 1rem; background: #05070b; box-shadow: 0 1.5rem 5rem #0009, 0 0 2rem #0879c522; }
+    .hero-art img { display: block; width: 100%; height: auto; }
+    .invite { width: min(100%, 44rem); margin: 2.35rem auto 0; padding: clamp(1.4rem, 4vw, 2.4rem); text-align: center; background: linear-gradient(145deg, #141d2a, var(--panel)); border: 1px solid #25374e; border-radius: 1rem; }
+    h1 { margin: 0 0 .5rem; font-size: clamp(1.65rem, 4vw, 2.35rem); line-height: 1.15; letter-spacing: -.035em; }
+    .intro { max-width: 34rem; margin: .7rem auto 1.25rem; color: var(--muted); }
+    .details { display: flex; flex-wrap: wrap; justify-content: center; gap: .65rem; margin: 1.2rem 0; }
+    .pill { padding: .45rem .8rem; border: 1px solid #33465c; border-radius: 999px; color: #eaf2fb; font-size: .94rem; }
+    .treat { margin: 1rem 0 1.25rem; color: #d7f5c3; font-weight: 700; }
+    .cta { display: inline-flex; min-height: 3.25rem; align-items: center; justify-content: center; padding: .8rem 1.4rem; border-radius: .65rem; background: linear-gradient(100deg, #087aff, #1361e8); color: white; font-size: 1rem; font-weight: 800; text-decoration: none; box-shadow: 0 .5rem 1.8rem #087aff44; transition: transform .15s ease, filter .15s ease; }
+    .cta:hover { transform: translateY(-2px); filter: brightness(1.12); }
+    .cta:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    .note { margin: .9rem 0 0; color: #aeb9c7; font-size: .9rem; }
+    footer { padding: 1.4rem 0 2rem; text-align: center; color: #8290a1; font-size: .85rem; }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 1rem, 70rem); }
+      header { padding: .9rem .2rem; }
+      .hero-art { border-radius: .65rem; }
+      .invite { margin-top: 1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { .cta { transition: none; } }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#inizio" aria-label="Scalping Open Flow — inizio">
+      <span class="brand-mark" aria-hidden="true"></span>
+      SCALPING OPEN FLOW
+    </a>
+  </header>
+  <main id="inizio" class="wrap">
+    <div class="hero-art">
+      <img src="assets/apericena-open-flow-hero.png" alt="Andrea e l’omino Nasdaq insieme a un tavolo imbandito per l’apericena del meetup Scalping Open Flow">
+    </div>
+    <section class="invite" aria-labelledby="titolo">
+      <h1 id="titolo">Ci vediamo dal vivo?</h1>
+      <p class="intro">Il primo meetup della community Scalping Open Flow è una serata semplice: apericena, due chiacchiere e finalmente l’occasione di conoscerci di persona.</p>
+      <div class="details" aria-label="Dettagli dell’incontro">
+        <span class="pill"><time datetime="2026-12-12">Sabato 12 dicembre 2026</time></span>
+        <span class="pill">Milano o immediato hinterland</span>
+      </div>
+      <p class="treat">Il primo giro lo offre Maxx.</p>
+      <a class="cta" href="https://docs.google.com/forms/d/1FmaD_3oMk0J08U9X6BAOj4QWoXXp60ujL7fta0xwVgs/viewform">Lascia la tua pre-adesione</a>
+      <p class="note">Indirizzo e orario li comunicheremo appena scelta la location.</p>
+    </section>
+  </main>
+  <footer class="wrap">Una serata della community Scalping Open Flow.</footer>
+</body>
+</html>
